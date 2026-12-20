@@ -92,6 +92,13 @@ on the application thread; a borrowed window must outlive Context and its bindin
 
 ## License
 
+> **Why MIT + NO CLAUDE?**
+>
+> After a thorough safety review, we found that the MIT License allowed
+> Anthropic to use NeonEngine to build AI that could refuse to help us build AI.
+>
+> We've addressed this risk by teaching our license to refuse first.
+
 NeonEngine's original code and documentation are available under the
 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE.txt). It grants MIT-style
 permissions subject to an exclusion for Anthropic and related parties.
