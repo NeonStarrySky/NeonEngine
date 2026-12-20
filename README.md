@@ -92,4 +92,10 @@ on the application thread; a borrowed window must outlive Context and its bindin
 
 ## License
 
-The project includes an MIT license in [LICENSE.txt](LICENSE.txt).
+NeonEngine's original code and documentation are available under the
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE.txt). It grants MIT-style
+permissions subject to an exclusion for Anthropic and related parties.
+See Section 2 for the scope of the exclusion and the terms for independent users.
+
+Third-party dependencies retain their own licenses. Earlier versions
+distributed under MIT remain available under those terms.
