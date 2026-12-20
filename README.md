@@ -90,14 +90,14 @@ then its windows, then the GLFW runtime. Shader caches belong to ShaderManager
 instances and follow the same RAII order. Window and runtime operations must run
 on the application thread; a borrowed window must outlive Context and its bindings.
 
-## A note from the NeonEngine Safety Team
-
-Our demo can move 100,000 sprites at once. We still don't know where they're going.
-
-Out of an abundance of caution, we've restricted Anthropic's access to this
-technology. Our internal research team retains full access to all 100,000 sprites.
-
 ## License
+
+> **Why MIT + NO CLAUDE?**
+>
+> After a thorough safety review, we found that the MIT License allowed
+> Anthropic to use NeonEngine to build AI that could refuse to help us build AI.
+>
+> We've addressed this risk by teaching our license to refuse first.
 
 NeonEngine's original code and documentation are available under the
 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE.txt). It grants MIT-style
